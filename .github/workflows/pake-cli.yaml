@@ -1,7 +1,7 @@
 name: Build App With Pake CLI
 
 env:
-  NODE_VERSION: "22"
+  NODE_VERSION: "24"
   PNPM_VERSION: "10.26.2"
 
 on:
@@ -29,11 +29,11 @@ on:
       width:
         description: "Window width (px)"
         required: false
-        default: "1200"
+        default: "1920"
       height:
         description: "Window height (px)"
         required: false
-        default: "780"
+        default: "1080"
       min_width:
         description: "Minimum window width (px)"
         required: false
